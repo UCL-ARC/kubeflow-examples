@@ -16,7 +16,7 @@ Lets check if you have kubeflow installed.
 ```bash
 pip list
 ```
-You should see `kubeflow 0.5.0` and the other libraries that are installed in the default notebook image. Otherwise you can install the latest version.
+You should see `kubeflow 0.4.0` and the other libraries that are installed in the default notebook image. Otherwise you can install the latest version.
 
 ```bash
 pip install -U kubeflow
