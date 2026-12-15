@@ -28,7 +28,7 @@ from kubeflow.trainer import KubernetesBackendConfig, TrainerClient, CustomTrain
 
 ## Configure Distributed Training
 
-Now lets configure our trainer for distributed training.
+Now let's define the node count and resource allocation for the training job:
 
 ```python
 class TrainingConfig:
@@ -234,16 +234,16 @@ def monitor_job(job_id, follow_logs=True):
 Wait briefly for the pod to initialize, then monitor the job until completion:
 
 ```python
-print(f"\n✅ Job submitted successfully! Job ID: {job_id}")
+print(f"\n Job submitted successfully! Job ID: {job_id}")
 
 # Wait a moment for job to start
-print("\n⏳ Waiting for job to initialize...")
+print("\n Waiting for job to initialize...")
 time.sleep(10)
 
 # Monitor job
 status = monitor_job(job_id, follow_logs=True)
 
-print(f"\n🎯 Job finished with status: {status}")
+print(f"\n Job finished with status: {status}")
 ```
 
 Now lets see the training logs.
@@ -257,7 +257,7 @@ for logline in TrainerClient().get_job_logs(job_id, follow=True):
 ### Expected Output
 When the job runs successfully, you should see output similar to
 
-```
+```text
 ==================================================
 PYTORCH DISTRIBUTED TRAINING INITIALIZED
 Backend: nccl
