@@ -1,7 +1,7 @@
 ---
 title: Getting started with kubectl
 description:
-weight: 3
+weight: 1
 ---
 
 The following examples show how to use `kubectl` to manage resources on the Unified-AI platform.
